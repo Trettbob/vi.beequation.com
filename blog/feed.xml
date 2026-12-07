@@ -5,7 +5,27 @@
     <link>https://vi.beequation.com/blog/</link>
     <description>Tin tức, ý tưởng học toán và hướng dẫn mới từ Beequation.</description>
     <language>vi</language>
-    <lastBuildDate>Mon, 12 Oct 2026 00:00:00 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 11 Nov 2026 00:00:00 +0000</lastBuildDate>
     <atom:link href="https://vi.beequation.com/blog/feed.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Thẻ ghép hai số có tổng bằng 10 và 20, kèm đáp án</title>
+      <link>https://vi.beequation.com/learn/worksheets/number-bonds-puzzle-cards.html?utm_source=rss</link>
+      <pubDate>Wed, 11 Nov 2026 00:00:00 +0000</pubDate>
+      <description>In 12 thẻ tách–gộp số thành hai bộ tổng bằng 10 và 20. Có hình minh họa, đường cắt, đáp án riêng và gợi ý hướng dẫn trẻ bằng que tính.</description>
+      <dc:creator>Lee Trett</dc:creator>
+      <guid isPermaLink="true">https://vi.beequation.com/learn/worksheets/number-bonds-puzzle-cards.html</guid>
+      <enclosure url="https://beequation.com/assets/og-image.png" length="55579" type="image/png" />
+      <media:content url="https://beequation.com/assets/og-image.png" medium="image" />
+    </item>
+    <item>
+      <title>Cách tính nhẩm nhanh hơn cho người lớn, có bài tập và đáp án</title>
+      <link>https://vi.beequation.com/learn/get-faster-at-mental-maths.html?utm_source=rss</link>
+      <pubDate>Wed, 04 Nov 2026 00:00:00 +0000</pubDate>
+      <description>Luyện tính nhẩm bằng cách tách số, làm tròn rồi điều chỉnh và dùng phép nhân đã biết. Có ví dụ từng bước, bài tập ngắn và cách kiểm tra kết quả.</description>
+      <dc:creator>Lee Trett</dc:creator>
+      <guid isPermaLink="true">https://vi.beequation.com/learn/get-faster-at-mental-maths.html</guid>
+      <enclosure url="https://beequation.com/assets/og-image.png" length="55579" type="image/png" />
+      <media:content url="https://beequation.com/assets/og-image.png" medium="image" />
+    </item>
   </channel>
 </rss>
